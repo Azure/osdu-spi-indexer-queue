@@ -9,6 +9,9 @@
 
 Indexer Queue moves record and schema change events from Service Bus to the Indexer, so that what Storage and Schema write becomes searchable.
 
+> [!NOTE]
+> Version 2.0.0 aligns version numbers across the OSDU SPI service repositories. The major bump does not by itself mark a breaking change.
+
 ## At a glance
 
 | | |

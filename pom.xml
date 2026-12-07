@@ -22,7 +22,7 @@
         <appengine.maven.plugin>1.0.0</appengine.maven.plugin>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <failOnMissingWebXml>false</failOnMissingWebXml>
-        <log4j.version>2.25.5</log4j.version>
+        <log4j.version>2.25.6</log4j.version>
         <json-smart.version>2.6.0</json-smart.version>
         <jackson.version>2.21.8</jackson.version>
         <jackson3.version>3.1.8</jackson3.version>

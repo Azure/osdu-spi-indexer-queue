@@ -57,7 +57,7 @@
         </snapshotRepository>
     </distributionManagement>
     <properties>
-        <log4j.version>2.25.5</log4j.version>
+        <log4j.version>2.25.6</log4j.version>
         <jackson.version>2.18.12</jackson.version>
     </properties>
     <dependencyManagement>

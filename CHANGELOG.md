@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.0.1](https://github.com/Azure/osdu-spi-indexer-queue/compare/v2.0.0...v2.0.1) (2026-12-22)
+
+
+### 🔧 Miscellaneous
+
+* **notice:** Refresh NOTICE from Component Governance ([8367628](https://github.com/Azure/osdu-spi-indexer-queue/commit/8367628136d1289910e9668a80c9ec184d55b4de))
+* **notice:** Refresh NOTICE from Component Governance ([586c510](https://github.com/Azure/osdu-spi-indexer-queue/commit/586c510d307d6d86a9c82ef3e04aebd01ceda940))
+* Sync template updates ([fa1d270](https://github.com/Azure/osdu-spi-indexer-queue/commit/fa1d2701ea20bce6f4338404dbabe966a8fd621f))
+* Sync template updates ([2d9eab9](https://github.com/Azure/osdu-spi-indexer-queue/commit/2d9eab9cd33f1e0b09e7bba8c06337e8f4a17e9d))
+* Sync template updates ([7842954](https://github.com/Azure/osdu-spi-indexer-queue/commit/7842954f0480a5df23217acf47f543d3403f8998))
+* **template-sync:** Sync template updates (updated 2026-12-15) ([89ccbbb](https://github.com/Azure/osdu-spi-indexer-queue/commit/89ccbbb0c778a7bd303e9bbecd03b6fab8c5ff11))
+* **template-sync:** Sync template updates (updated 2026-12-18) ([4b97655](https://github.com/Azure/osdu-spi-indexer-queue/commit/4b976555996443ab392320c904ce217a8cf97144))
+* **template-sync:** Sync template updates (updated 2026-12-21) ([e8cff5a](https://github.com/Azure/osdu-spi-indexer-queue/commit/e8cff5a6535127e6c3de7be4dbfc611522369766))
+
 ## [2.0.0](https://github.com/Azure/osdu-spi-indexer-queue/compare/v1.4.0...v2.0.0) (2026-12-01)
 
 
